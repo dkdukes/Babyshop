@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pre Order</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+      <header class="max-w-6xl mx-auto px-4 py-1 sticky top-0">
+        <!-- Navbar -->
+        <nav class="flex justify-between items-center bg-white py-2 px-4 rounded-sm shadow transition sm:(min-width:640px) md:(min-width:768px) lg:(min-width:1024px)">
+            <div>
+                <button onclick="window.location.href='index.html';"
+                    class="text-4xl font-bold text-orange-300 p-4 rounded-md bg-gray-200 hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    Abujubuju <span class="block font-semibold text-2xl text-orange-600">Baby Shop</span>
+                </button>
+            </div>
+            <div class="space-x-10">
+                <a href="index.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">Home</a>
+                <a href="about.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500 ">About
+                    Us</a>
+                <a href="categories.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">Categories</a>
+                <a href="portfolio.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">Portfolio</a>
+                <a href="contact.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">Pre-Order
+                    </a>
+            </div>
+            <div>
+                <button onclick="window.location.href='portfolio.html';" class="bg-gray-200 p-6 rounded-md text-3xl font-semibold text-orange-800 hover:bg-gray-300">Shop Now</button>
+                <!-- <a href="portfolio.html" class="bg-gray-200 p-6 rounded-md text-3xl font-semibold text-orange-800 hover:bg-gray-300">Shop Now</a> -->
+               
+            </div>
+        </nav>
+    </header>
+    <main class="max-w-6xl mx-auto py-6 px-4 bg-gray-200 rounded-md shadow mt-4">
+        <h1 class="text-3xl text-orange-300 font-bold">Can't find what you're looking for in our Portfolio?</h1>
+        <p class="text-xl text-orange-400 font-semibold">Please submit your order below</p>
+        <form action="" method="post" enctype="multipart/form-data" data-netlify="true">
+            <label for="fname">First Name:*</label>
+            <input type="text" name="fname" id="fname" class="bg-white rounded-md my-2 mx-10 w-1/3 px-2" required placeholder="John"><br>
+            <label for="lname">Last Name:*</label>
+            <input type="text" name="lname" id="lname" class="bg-white rounded-md my-2 mx-10 w-1/3 px-2" required placeholder="Doe"><br>
+            <label for="phone">Phone Number:*</label>
+            <input type="number" name="phone" id="phone" class="bg-white rounded-md my-2 mx-3 w-1/3 px-2" required placeholder="0700000000"><br>
+            <label for="email">Email Address:*</label>
+            <input type="email" name="email" id="email" class="bg-white rounded-md my-2 mx-4 w-1/3 px-2" required placeholder="johndoe@gmail.com"><br>
+            <label for="location">Location:</label>
+            <select name="location" id="location" class="my-2">
+                <option value="null" >Choose location</option>
+                <option value="utawala">Utawala</option>
+                <option value="Kangemi">Kangemi</option>
+                <option value="Ruiru">Ruiru</option>
+                <option value="Karen">Karen</option>
+                <option value="Kileleshwa">Kileleshwa</option>
+                <option value="Ngong">Ngong</option>
+            </select>
+            <p class="my-2 text-lg font-serif">Select the category you're looking for:</p>
+            <label for="cloth">Baby Care:</label>
+            <input type="checkbox" name="cloth" id="cloth" value="carrier" class="">
+            <label for="cloth">Clothing:</label>
+            <input type="checkbox" name="cloth" id="cloth" value="clothing">
+            <label for="carry">Carriers:</label>
+            <input type="checkbox" name="carry" id="carry" value="carrier">
+            <label for="feed">Feeding:</label>
+            <input type="checkbox" name="feed" id="feed" value="feeding">
+            <p class="my-2 text-lg font-serif">Choose the size:</p>
+            <label for="size">Small</label>
+            <input type="radio" name="size" id="size" value="small">
+            <label for="size">1XL</label>
+            <input type="radio" name="size" id="size" value="1xl">
+            <label for="size">2XL</label>
+            <input type="radio" name="size" id="size" value="2xl">
+            <label for="size">3XL</label>
+            <input type="radio" name="size" id="size" value="3xl">
+            <label for="size">4XL</label>
+            <input type="radio" name="size" id="size" value="4xl"><br>
+            <p class=" inline text-lg font-serif">Attach an image of the item:</p>
+            <input type="file" name="file" id="file" class=""><br>
+            <label for="decription" class="my-2">Description:</label><br>
+            <textarea name="description" id="description" class="bg-white rounded-md my-2 mx-2 w-full px-3 py-2 resize-y h-60" placeholder="Describe the Item "></textarea><br>
+            <input type="submit" name="Submit" id="submit" class="bg-blue-400 hover:bg-blue-500 py-5 px-10 rounded-md text-white ">
+        </form>
+    </main>
+    <footer class="max-w-6xl mx-auto py-6 px-4 rounded-md shadow">
+        <!-- footer -->
+        <div class="bg-white text-black flex flex-col gap-2">
+            <div class="py-2 px-2 flex justify-between items-center">
+                <div class="">
+                    <ul>
+                        <li>Boys Outfits</li>
+                        <li>Breast Pumps</li>
+                        <li>Baby Walker</li>
+                        <li>Baby Bath Essentials</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li>Girls Outfits</li>
+                        <li>Diaper Bags</li>
+                        <li>Feeding Chairs</li>
+                        <li>Car Seats & Carriers</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li>Kids Shoes</li>
+                        <li>Patty Training</li>
+                        <li>Kids rides & toys</li>
+                        <li>Newborn Essentials</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul class="flex flex-col ">
+                        <li><img src="assets/icons/location.png" alt="A location picture"
+                                class="inline w-8 h-6 pr-2">Sasa Mall,2nd Floor,Shop F4</li>
+                        <li><img src="assets/icons/whatsapp.png" alt="A whatsapp picture"
+                                class="inline w-8 h-6 pr-2">+254 726 128 360</li>
+                        <li><img src="assets/icons/instagram.png" alt="An instagram picture"
+                                class="inline w-8 h-6 pr-2">Abujubuju_baby</li>
+                        <li><img src="assets/icons/tiktok.png" alt="A tiktok picture"
+                                class="inline w-8 h-6 pr-2">Abujubuju-Shop</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center bg-gray-300 text-red-600">
+                <p>&copy; 2026. Abujubuju Baby Shop. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

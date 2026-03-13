@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abujubuju Baby Shop</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="antialiased bg-gray-100">
+    <header class="max-w-6xl mx-auto px-4 py-1 sticky top-0">
+        <!-- Navbar -->
+        <nav class="flex justify-between items-center bg-white py-2 px-4 rounded-sm shadow transition sm:(min-width:640px) md:(min-width:768px) lg:(min-width:1024px)">
+            <div>
+                <button onclick="window.location.href='index.html';"
+                    class="text-4xl font-bold text-orange-300 p-4 rounded-md bg-gray-200 hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    Abujubuju <span class="block font-semibold text-2xl text-orange-600">Baby Shop</span>
+                </button>
+            </div>
+            <div class="space-x-10">
+                <a href="index.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">Home</a>
+                <a href="about.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500 ">About
+                    Us</a>
+                <a href="categories.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">Categories</a>
+                <a href="portfolio.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">Portfolio</a>
+                <a href="contact.html"
+                    class="hover:bg-gray-300 p-4 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">Pre-Order
+                    </a>
+            </div>
+            <div>
+                <button onclick="window.location.href='portfolio.html';" class="bg-gray-200 p-6 rounded-md text-3xl font-semibold text-orange-800 hover:bg-gray-300">Shop Now</button>
+                <!-- <a href="portfolio.html" class="bg-gray-200 p-6 rounded-md text-3xl font-semibold text-orange-800 hover:bg-gray-300">Shop Now</a> -->
+               
+            </div>
+        </nav>
+    </header>
+    <main class="max-w-6xl mx-auto px-4 py-2">
+        <!-- Hero section -->
+        <section class="">
+            <div
+                class="bg-[url(/assets/images/main1.jpg)] h-screen bg-cover bg-no-repeat bg-center px-2 py-30 text-5xl font-bold text-orange-400">
+                Abujubuju Baby Shop <span class="block text-3xl py-10 text-orange-600">Your one stop shop for all your
+                    Baby needs</span>
+            </div>
+        </section>
+        <!-- About us section  -->
+        <section class="">
+            <h2 class="text-4xl px-5 pt-4 font-bold font-serif text-orange-400">Who are we?</h2>
+            <div class="flex flex-col md:flex-row pt-3 rounded-md shadow bg-gray-200">
+                <div>
+                    <img src="assets/images/main.webp" alt="An image of about us" class="w-600 h-30%">
+                </div>
+                <div>
+                    <p class="text-xl pt-5 pl-5 font-mono">Abujubuju Baby Shop is your trusted destination for quality
+                        baby products. We are passionate about helping parents find safe,
+                        comfortable, and affordable items for their little ones. From baby clothing and accessories to
+                        essential care products, we carefully
+                        select items that support your baby’s growth and happiness.
+                    </p>
+                    <a href="about.html"
+                        class="bg-orange-300 text-xl px-1 py-1 mx-10 rounded-md hover:bg-orange-400">Learn More...</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="">
+            <p class="text-4xl px-5 pt-4 font-bold font-serif text-orange-400">Our categories</p>
+            <div class="flex gap-2 pt-4 flex-col md:flex-row">
+                <div class="p-2 bg-gray-200 hover:bg-gray-300 rounded-md shadow">
+                    <img src="assets/images/clothing.webp" alt="A cloth picture">
+                    <p class="text-xl text-center pt-2">Clothing</p>
+                </div>
+                <div class="p-2 bg-gray-200 hover:bg-gray-300 rounded-md shadow">
+                    <img src="assets/images/carriers.webp" alt="A Carriers Picture">
+                    <p class="text-xl text-center pt-2">Baby Carriers</p>
+                </div>
+                <div class="p-2 bg-gray-200 hover:bg-gray-300 rounded-md shadow">
+                    <img src="assets/images/feeding.webp" alt="A feeding Picture">
+                    <p class="text-xl text-center pt-2">Feeding</p>
+                </div>
+                <div class="p-2 bg-gray-200 hover:bg-gray-300 rounded-md shadow">
+                    <img src="assets/images/nursery.webp" alt="A nursery Picture">
+                    <p class="text-xl text-center pt-2">Nursery</p>
+                </div>
+            </div>
+            <a href="categories.html" class="bg-orange-300 text-xl px-1 py-1 mt-1 rounded-md hover:bg-orange-400">Want
+                to explore more?</a>
+        </section>
+
+        <!-- Portfolio section -->
+        <section>
+            <p class="text-4xl px-5 pt-4 font-bold font-serif text-orange-400">Featured Items</p>
+            <div class="flex gap-2 flex-col md:flex-row">
+                <div class="bg-gray-200 rounded-md shadow hover:bg-gray-300 p-2">
+                    <img src="assets/images/breastfeeding.webp" alt="Breastfeeding image" class="h-80 w-170">
+                </div>
+                <div class="bg-gray-200 rounded-md shadow hover:bg-gray-300 p-2">
+                    <img src="assets/images/diaperbags.webp" alt="Diaper Bags image" class="h-80 w-170">
+                </div>
+                <div class="bg-gray-200 rounded-md shadow hover:bg-gray-300 p-2">
+                    <img src="assets/images/mittens.webp" alt="Mittens image" class="h-80 w-170">
+                </div>
+                <div class="bg-gray-200 rounded-md shadow hover:bg-gray-300 p-2">
+                    <img src="assets/images/rompers.webp" alt="Rompers image" class="h-80 w-170">
+                </div>
+            </div>
+            <a href="portfolio.html" class="bg-orange-300 text-xl px-1 py-1 mt-1 rounded-md hover:bg-orange-400">View
+                More...</a>
+
+        </section>
+
+    </main>
+    <footer class="max-w-6xl mx-auto py-6 px-4 rounded-md shadow">
+        <!-- footer -->
+        <div class="bg-white text-black flex flex-col gap-2">
+            <div class="py-2 px-2 flex justify-between items-center">
+                <div class="">
+                    <ul>
+                        <li>Boys Outfits</li>
+                        <li>Breast Pumps</li>
+                        <li>Baby Walker</li>
+                        <li>Baby Bath Essentials</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li>Girls Outfits</li>
+                        <li>Diaper Bags</li>
+                        <li>Feeding Chairs</li>
+                        <li>Car Seats & Carriers</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li>Kids Shoes</li>
+                        <li>Patty Training</li>
+                        <li>Kids rides & toys</li>
+                        <li>Newborn Essentials</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul class="flex flex-col ">
+                        <li><img src="assets/icons/location.png" alt="A location picture"
+                                class="inline w-8 h-6 pr-2">Sasa Mall,2nd Floor,Shop F4</li>
+                        <li><img src="assets/icons/whatsapp.png" alt="A whatsapp picture"
+                                class="inline w-8 h-6 pr-2">+254 726 128 360</li>
+                        <li><img src="assets/icons/instagram.png" alt="An instagram picture"
+                                class="inline w-8 h-6 pr-2">Abujubuju_baby</li>
+                        <li><img src="assets/icons/tiktok.png" alt="A tiktok picture"
+                                class="inline w-8 h-6 pr-2">Abujubuju-Shop</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center bg-gray-300 text-red-600">
+                <p>&copy; 2026. Abujubuju Baby Shop. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
